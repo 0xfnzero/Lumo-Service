@@ -21,6 +21,12 @@
 
 ## Desktop downloads
 
+[**Lumo Service · v0.1.0-beta.2 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Service/releases/download/v0.1.0-beta.2/Lumo-Service-v0.1.0-beta.2-mac-arm64.zip)
+
+Preview build, ad-hoc signed and not notarized by Apple. macOS may block installation.
+
+SHA-256 · `4e5128eb7f2f52ff52418e85ea7478580de45a7bbe65e35c67f8610ddfab3de8`
+
 Check the [download section](https://service.lumoai.work/en#download) for available builds and platform support. Only use the named installer assets in an official release. GitHub’s automatic ZIP and TAR archives contain documentation only.
 
 Open the app and authorize it in the system browser at [Lumo Account](https://auth.lumoai.work/account?ui_locales=en) with a verified email. Set up your provider in the desktop app for AI features. Your provider may charge for usage. Never share API keys in public issues.
@@ -35,6 +41,10 @@ Open the app and authorize it in the system browser at [Lumo Account](https://au
 - **物业维修** — 住户在线报修、确认上门时间或申请改期。维修人员按楼栋和房号记录入场安排与完工复核。
 
 ## 下载与登录
+
+[**Lumo Service · v0.1.0-beta.2 · Mac Apple Silicon · 657 MB**](https://github.com/0xfnzero/Lumo-Service/releases/download/v0.1.0-beta.2/Lumo-Service-v0.1.0-beta.2-mac-arm64.zip)
+
+下载后解压并拖入「应用程序」。测试包采用临时签名，未经 Apple 公证，macOS 可能阻止打开。
 
 请在[桌面下载区](https://service.lumoai.work/zh#download)查看可用版本与系统要求。安装时请选择发布页中明确标注平台的安装包。GitHub 自动生成的 ZIP 和 TAR 归档只包含说明文档。
 
